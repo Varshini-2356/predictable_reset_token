@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+  <section class="card">
+    <h2>Switch Mode</h2>
+    <form method="post">
+      <label>Select mode:</label>
+      <select name="mode">
+        <option value="INSECURE" {% if mode=='INSECURE' %}selected{% endif %}>INSECURE (predictable Base64)</option>
+        <option value="SECURE" {% if mode=='SECURE' %}selected{% endif %}>SECURE (random token + server store)</option>
+      </select>
+      <p class="muted">Switching to SECURE will use cryptographically-random tokens stored server-side (recommended).</p>
+      <button class="btn" type="submit">Apply</button>
+    </form>
+  </section>
+{% endblock %}

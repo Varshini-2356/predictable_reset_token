@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+  <section class="card">
+    <h2>Forgot Password</h2>
+    <form method="post">
+      <label>Username (demo):</label>
+      <input type="text" name="username" placeholder="e.g. alice" required>
+      <p class="muted">In a real site we'd email a reset link. For this demo we show it so you can click/test easily.</p>
+      <button class="btn" type="submit">Send reset link</button>
+    </form>
+  </section>
+{% endblock %}

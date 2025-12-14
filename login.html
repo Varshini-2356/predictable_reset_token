@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+  <section class="card">
+    <h2>Login (demo)</h2>
+    <p>Users in demo DB:</p>
+    <ul>
+      {% for u, info in users.items() %}
+        <li><strong>{{ u }}</strong> — password: "{{ info.password }}" (demo only)</li>
+      {% endfor %}
+    </ul>
+    <p><a class="btn" href="{{ url_for('forgot') }}">Forgot Password?</a></p>
+  </section>
+{% endblock %}

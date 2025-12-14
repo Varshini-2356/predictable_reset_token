@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+  <section class="card">
+    <h2>Reset Link ({{ mode }})</h2>
+    <p>Reset URL (click to test):</p>
+    <p><a class="link" href="{{ reset_url }}">{{ reset_url }}</a></p>
+    <p>Token:</p>
+    <pre class="token">{{ token }}</pre>
+    <p class="muted">For the insecure version, an attacker can reconstruct/generate this token if they know the scheme and approximate timestamp.</p>
+    <p><a class="btn" href="{{ reset_url }}">Open reset page</a></p>
+  </section>
+{% endblock %}
